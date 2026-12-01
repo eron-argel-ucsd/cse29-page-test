@@ -655,4 +655,4 @@ it's getting pretty close to the bottom of the page
 <br>
 <br>
 wow you scrolled to the bottom of the page! good job i guess.
-![go back to the top](https://eron-argel-ucsd.github.io/cse29-page-test/any-name.html)
+[go back to the top](https://eron-argel-ucsd.github.io/cse29-page-test/any-name.html)
